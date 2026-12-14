@@ -33,7 +33,7 @@
       <template #actions="{ data }">
         <!-- base actions -->
         <VLCrudAction
-          v-if="editable"
+          v-if="editable && (isEditable?.(data) ?? true)"
           icon="pencil"
           :tooltip="translationFn(editTooltipI18nKey)"
           @click="() => onClickAction(editAction)(data)"
