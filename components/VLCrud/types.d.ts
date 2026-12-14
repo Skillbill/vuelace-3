@@ -34,6 +34,7 @@ export interface VLCrudProps {
     form_fields: Omit<VLCrudFormFieldType, 'label'>[];
     actions: VLCrudActionType[];
     editable?: boolean;
+    isEditable?: (data: any) => boolean;
     showAddButton?: boolean;
     components?: {
         [key: string]: Component;
